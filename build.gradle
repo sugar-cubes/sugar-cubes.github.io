@@ -18,7 +18,7 @@ asciidoctor {
         ant.copy(todir: "${buildDir}/docs/asciidoc/images") {
             fileset(dir: "src/docs/images")
         }
-        // robots.txt of the whole site: the sitemaps of the projects
+        // robots.txt and llms.txt of the whole site: the sitemaps and the llms.txt of the projects
         ant.copy(todir: "${buildDir}/docs/asciidoc") {
             fileset(dir: "src/docs/static")
         }
