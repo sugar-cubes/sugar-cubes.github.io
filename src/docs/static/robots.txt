@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sugar-cubes.github.io/sugar-cubes-cloner/sitemap.xml
