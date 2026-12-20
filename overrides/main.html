@@ -1,0 +1,30 @@
+{#- the preview of the links to the site in messengers and social networks (Open Graph, Twitter cards) -#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {%- set description = page.meta.description if page.meta and page.meta.description else config.site_description %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ config.site_name }}">
+  <meta property="og:description" content="{{ description | e }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta name="twitter:card" content="summary">
+  {#- the organization and its libraries for search engines and their AI answers -#}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "{{ config.site_name }}",
+    "description": "{{ config.site_description }}",
+    "url": "{{ config.site_url }}",
+    "author": { "@type": "Person", "name": "{{ config.site_author }}" },
+    "hasPart": {
+      "@type": "SoftwareSourceCode",
+      "name": "Sugar Cubes Cloner",
+      "url": "https://sugar-cubes.github.io/sugar-cubes-cloner/",
+      "codeRepository": "https://github.com/sugar-cubes/sugar-cubes-cloner",
+      "programmingLanguage": "Java"
+    }
+  }
+  </script>
+{% endblock %}

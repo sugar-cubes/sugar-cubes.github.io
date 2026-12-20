@@ -1,0 +1,51 @@
+[project]
+site_name = "sugar-cubes"
+site_description = "Open source Java libraries by Maxim Butov, Apache License 2.0."
+site_author = "Maxim Butov"
+site_url = "https://sugar-cubes.github.io/"
+copyright = "Copyright &copy; 2017-2026 Maxim Butov, Apache License 2.0"
+repo_url = "https://github.com/sugar-cubes"
+repo_name = "sugar-cubes"
+# the pages and the files published as they are: robots.txt, llms.txt, the verification of Google Search Console and
+# Yandex Webmaster
+docs_dir = "docs"
+site_dir = "site"
+nav = [
+  { "Home" = "index.md" },
+  { "Sugar Cubes Cloner" = "https://sugar-cubes.github.io/sugar-cubes-cloner/" },
+]
+
+[project.theme]
+# templates over those of the theme: the preview of the links to the site, see overrides/main.html
+custom_dir = "overrides"
+language = "en"
+logo = "assets/logo.svg"
+favicon = "assets/logo.svg"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+attr_list = {}
+toc.permalink = true
+pymdownx.highlight = {}
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {}
