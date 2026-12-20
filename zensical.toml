@@ -3,7 +3,7 @@ site_name = "sugar-cubes"
 site_description = "Open source Java libraries by Maxim Butov, Apache License 2.0."
 site_author = "Maxim Butov"
 site_url = "https://sugar-cubes.github.io/"
-copyright = "Copyright &copy; 2017-2026 Maxim Butov, Apache License 2.0"
+copyright = "Copyright &copy; 2017-2026 <a href=\"https://mbutov.github.io\">Maxim Butov</a>, Apache License 2.0"
 repo_url = "https://github.com/sugar-cubes"
 repo_name = "sugar-cubes"
 # the pages and the files published as they are: robots.txt, llms.txt, the verification of Google Search Console and

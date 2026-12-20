@@ -4,7 +4,7 @@ description: Open source Java libraries by Maxim Butov, Apache License 2.0.
 
 # sugar-cubes
 
-Open source Java libraries by Maxim Butov, Apache License 2.0.
+Open source Java libraries by [Maxim Butov](https://mbutov.github.io), Apache License 2.0.
 
 ## Sugar Cubes Cloner
 
