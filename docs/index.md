@@ -6,7 +6,7 @@ description: Open source Java libraries by Maxim Butov, Apache License 2.0.
 
 Open source Java libraries by [Maxim Butov](https://mbutov.github.io), Apache License 2.0.
 
-## Sugar Cubes Cloner
+## sugar-cubes-cloner
 
 Deep cloning of Java object graphs: shared references and cycles, records, JDK collections, your classes without any
 code in them.
